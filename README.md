@@ -96,4 +96,4 @@ GitHub: [@libra-mtanveer316](https://github.com/libra-mtanveer316)
 
 **Batch:** 01
 
-*Learning by coding, practicing, and improving every week.*
+*Learning by coding, practicing and improving every week.*
