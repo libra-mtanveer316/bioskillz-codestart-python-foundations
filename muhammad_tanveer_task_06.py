@@ -274,3 +274,4 @@ def gc_content(seq):
 print(gc_content("ATGCGC"))     # 66.67
 print(gc_content("AATT"))       # 0.0
 print(gc_content("GGCC"))       # 100.0
+
