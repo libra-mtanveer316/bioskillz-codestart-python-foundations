@@ -1,19 +1,16 @@
 
-# 🐍 CodeStart Tasks – Python Foundations
+# 🐍 BioSkillz CodeStart – Python Foundations
 
-A collection of weekly Python programming exercises, practical assignments, and learning activities completed as part of the **BioSkillz CodeStart – Python Foundations Program (Batch 01)**.
+A collection of Python programming exercises and practical assignments completed as part of the **BioSkillz CodeStart – Python Foundations Program (Batch 01)**.
 
 ## 📂 Repository Structure
 
 ```text
-codestart-tasks/
+bioskillz-codestart-python-foundations/
 │
-├── week-03/
-│   ├── muhammad_tanveer_task_05.py
-│   ├── muhammad_tanveer_task_06.py
-│   └── marks.csv
-│
-└── README.md
+├── README.md
+├── muhammad_tanveer_task_05.py
+└── muhammad_tanveer_task_06.py
 ```
 
 ## 📚 Weekly Progress
@@ -26,26 +23,23 @@ codestart-tasks/
 
 **Session 05: Dictionaries and Sets**
 - Creating, updating and deleting dictionary items
-- Reading values safely with `.get()`
-- Looping with `.items()`
+- Accessing values using `.get()`
+- Iterating through dictionaries using `.items()`
 - Word frequency counter
 - Student records and finding the topper
-- Phone book program with a menu
+- Phone book program
 - Set operations: union, intersection and difference
-- DNA base counter
 
 **Session 06: Functions and Libraries**
-- Writing functions with parameters and default values
+- Functions with parameters and default values
 - Return vs print
 - Docstrings
 - Built-in functions such as `round()`, `divmod()` and `sorted()`
 - The `math` module
-- Reading a CSV file with `csv.DictReader`
-- Writing results to a text file
+- Reading CSV files
+- Writing results to text files
 - BMI calculator and grade report
 - GC content calculator
-
-[Explore Week 03 →](./week-03/)
 
 ## 🛠️ Technologies & Tools
 
@@ -53,43 +47,41 @@ codestart-tasks/
 - Visual Studio Code
 - Git
 - GitHub
-- pandas (used in the bonus task)
+- pandas (if used in the assignments)
 
 ## 🚀 Getting Started
 
 Clone this repository:
 
 ```bash
-git clone https://github.com/libra-mtanveer316/codestart-tasks.git
+git clone https://github.com/libra-mtanveer316/bioskillz-codestart-python-foundations.git
 ```
 
-Navigate to the repository:
+Navigate to the project:
 
 ```bash
-cd codestart-tasks
+cd bioskillz-codestart-python-foundations
 ```
 
-Run the Week 03 assignments:
+Run Session 05:
 
 ```bash
-python week-03/muhammad_tanveer_task_05.py
+python muhammad_tanveer_task_05.py
 ```
 
-Task 06 reads `marks.csv`, so run it from inside the `week-03` folder and install the libraries first:
+Run Session 06:
 
 ```bash
-pip install pandas openpyxl
-cd week-03
 python muhammad_tanveer_task_06.py
 ```
 
 ## 🎯 Learning Objectives
 
-- Store and look up data using dictionaries and sets.
-- Write reusable functions with parameters and return values.
-- Use built-in functions and the `math` module.
-- Read and write files in Python.
-- Understand debugging and error correction.
+- Work with dictionaries and sets.
+- Develop reusable functions.
+- Understand Python built-in functions and libraries.
+- Read and write files.
+- Practice debugging and problem-solving.
 - Apply programming concepts through practical exercises.
 
 ## 👨‍💻 Author
